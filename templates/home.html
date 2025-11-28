@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+  <h1>Welcome to the Wikipedia Flask App!</h1>
+  <p>This is a simple Flask app demo.</p>
+
+
+  <h2>Search Wikipedia</h2>
+  <p>Go to the <a href="{{ url_for('search') }}">Search Page</a> to look up Wikipedia articles.</p>
+  <img src="{{ url_for('static', filename='meme2.jpg') }}" alt="Funny Meme" style="max-width: 100%; height: auto;">
+
+{% endblock %}

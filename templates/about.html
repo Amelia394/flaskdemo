@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+{% block content %}
+<h2>About This Project</h2>
+<p>This Flask app demonstrates:</p>
+<ul>
+  <li>Searching Wikipedia using Python and Flask</li>
+  <li>Handling missing pages and disambiguation</li>
+  <li>Displaying the page title, summary, and link</li>
+  <li>Reusable templates with a navigation bar</li>
+</ul>
+        <img src="{{ url_for('static', filename='meme.jpg') }}" alt="Funny Meme" style="max-width: 100%; height: auto;">
+{% endblock %}
